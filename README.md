@@ -1,6 +1,7 @@
 
 🌾 Maji Ndogo: Automated Agricultural Data Pipeline
-📌 1. The Problem: "The Data Integrity Crisis"
+📌 1. The Problem:
+"The Data Integrity Crisis"
 In the Maji Ndogo agricultural sector, data is collected from thousands of remote sensors (weather stations, soil probes, and GPS trackers). However, this raw data is often unreliable:
 
 Sensor Malfunctions: Soil sensors providing impossible pH or temperature readings.
